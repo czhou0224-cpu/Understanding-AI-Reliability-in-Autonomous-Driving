@@ -61,12 +61,23 @@ Overall accuracy should be reported alongside class-specific recall and sample c
 
 Future work includes training crops-only models, separating frames by drive, repeating experiments across random seeds, testing more pedestrian and cyclist examples, and comparing additional architectures and defenses.
 
-## Code and research materials
+## Code and Research Materials
 
-Before publishing, upload the original Colab notebook as `adversarial_robustness.ipynb` and the approved poster or presentation PDF under `documents/`. Add links to the uploaded materials here; a manuscript may also be included with mentor approval.
+### Google Colab Notebook
+[View Research Code](adversarial_robustness.ipynb)
 
-The project was developed in Google Colab using Python and PyTorch. To reproduce the experiments, open the original notebook in Colab, select a GPU runtime, follow its dependency and dataset setup, and execute cells in order. The notebook and its execution environment must be checked before claiming full reproducibility.
+The notebook contains the Python and PyTorch code used to train and evaluate KittiCNN and ResNet-18, including dataset preparation, FGSM and PGD attacks, and experimental results.
 
+### Research Poster
+[View Research Poster (PDF)](documents/research_poster.pdf)
+
+The poster summarizes the research question, methodology, results, and conclusions.
+
+### Experimental Results
+- [Performance Comparison Graph](results/accuracy_vs_recall.png)
+- [Experimental Results CSV](results/results.csv)
+- [Dataset Class Distribution](results/class_counts.csv)
+  
 ## Research presentations
 
 - CalCyAIVR Research Internship, Cal Poly Pomona (2026): research poster and project presentation.
